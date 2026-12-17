@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: PocketListings
+## Notes: Lightweight auction house tracker showing your active listings, sold items, and gold on the way from anywhere.
+## Author: devarhaug
+## Version: 0.1.0
+## IconTexture: Interface\Icons\INV_Misc_Coin_02
+## SavedVariables: PocketListingsDB
+## AddonCompartmentFunc: PocketListings_OnCompartmentClick
+## X-Category: Auction & Economy
+## X-Website: https://github.com/devarhaug/PocketListings
+# Add your CurseForge numeric Project ID below after creating the project on authors.curseforge.com:
+# ## X-Curse-Project-ID: 000000
+
+Core.lua
+Tracker.lua
+MinimapButton.lua
+Window.lua

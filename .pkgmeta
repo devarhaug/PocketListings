@@ -1,0 +1,16 @@
+package-as: PocketListings
+
+license-output: LICENSE.txt
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - .github
+  - .gitignore
+  - assets
+  - docs
+  - tests
+  - README.md
+  - "*.zip"
