@@ -8,8 +8,7 @@
 ## AddonCompartmentFunc: PocketListings_OnCompartmentClick
 ## X-Category: Auction & Economy
 ## X-Website: https://github.com/devarhaug/PocketListings
-# Add your CurseForge numeric Project ID below after creating the project on authors.curseforge.com:
-# ## X-Curse-Project-ID: 000000
+## X-Curse-Project-ID: 1881753
 
 Core.lua
 Tracker.lua
